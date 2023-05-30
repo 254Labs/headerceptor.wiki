@@ -15,5 +15,7 @@
 
 👏 Yay, you've have successfully completed installing Headerceptor.
 
+## Further reading
+
 Next, we suggest you to read [Using Headerceptor]() to know how to use the extension.
 <br/>Otherwise, you can also explore the tool yourself and get familiar. 
