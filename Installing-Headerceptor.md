@@ -1,4 +1,4 @@
-## Setup instructions:
+## Setup instructions
 
 * To install Headerceptor, all you need as a first step is having Burp Suite running successfully.
 * Then download the [latest version](https://github.com/254Labs/headerceptor/releases/download/v1.0.0/headeceptor-v1.0.0.jar) of the extension from the [releases](https://github.com/254Labs/headerceptor/releases) section.
@@ -13,7 +13,7 @@
 * Finally, click on the `Close` button.
 <br/><br/>![image](https://github.com/254Labs/headerceptor/assets/36628352/27810a55-4640-4247-835e-ece6e72b3984)<br/><br/>
 
-👏 Yay, you've have successfully completed installing Headerceptor.
+👏 Yay, you've now successfully completed installing Headerceptor. Happy hacking!
 
 ## Further reading
 
