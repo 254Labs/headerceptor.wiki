@@ -12,6 +12,7 @@
 * Now, click on the `Next` button, and you should see the message **Headerceptor v1.0.0, loaded successfully!** in the Output tab.
 * Finally, click on the `Close` button.
 <br/><br/>![image](https://github.com/254Labs/headerceptor/assets/36628352/27810a55-4640-4247-835e-ece6e72b3984)<br/><br/>
+<br/><br/>![image](https://github.com/254Labs/headerceptor/assets/36628352/bd75eb4a-efa6-48f1-886a-e8a0ee4cc6ae)<br/><br/>
 
 👏 Yay, you've now successfully completed installing Headerceptor. Happy hacking!
 
